@@ -9,3 +9,5 @@ A one-line excuse for oversleeping, built around a negotiated treaty with a pill
 Competition: https://make.fun/c/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7
 
 [Competition page](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
+
+The entry is a small Python script that writes its one-sentence excuse to /output/entry.txt.
