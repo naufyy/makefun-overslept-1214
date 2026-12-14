@@ -7,3 +7,5 @@ A one-line excuse for oversleeping, built around a negotiated treaty with a pill
 ![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/naufyy/makefun-overslept-1214/reward.svg)
 
 Competition: https://make.fun/c/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7
+
+[Competition page](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
